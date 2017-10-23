@@ -6,12 +6,12 @@ Welcome to the Top10 wiki!
 *  0x00-notice.md **(completed)**
 *  0x00-toc.md **(completed)**
 *  0x01-about-owasp.md **(completed)**
-*  0x02-foreword.md _(gerardocanedo)_
+*  0x02-foreword.md **(completed)**
 *  0x05-introduction.md _(kensetsu)_
 *  0x06-release-notes.md _(gtalentolane)_
 *  0x10-app-security-risks.md _(haanguloo)_
 *  0x11-t10.md _(cphoton)_
-*  0xa1-injection.md **(TO DO)**
+*  0xa1-injection.md _(joaquinperez-b)_
 *  0xa2-broken-authentication.md **(TO DO)**
 *  0xa3-sensitive-data-disclosure.md **(TO DO)**
 *  0xa4-xxe.md **(TO DO)**
