@@ -8,7 +8,7 @@ Welcome to the Top10 wiki!
 *  0x01-about-owasp.md **(completed)**
 *  0x02-foreword.md _(gerardocanedo)_
 *  0x05-introduction.md _(kensetsu)_
-*  0x06-release-notes.md **(TO DO)**
+*  0x06-release-notes.md _(gtalentolane)_
 *  0x10-app-security-risks.md **(TO DO)**
 *  0x11-t10.md **(TO DO)**
 *  0xa1-injection.md **(TO DO)**
