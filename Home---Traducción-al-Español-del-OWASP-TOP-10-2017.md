@@ -8,6 +8,7 @@ Welcome to the Top10 wiki!
 *  0x01-about-owasp.md **(completed)**
 *  0x02-foreword.md **(completed)**
 *  0x05-introduction.md _(kensetsu)_
+*  0xa4-xxe.md _(erosseleth)_
 *  0x06-release-notes.md _(gtalentolane)_
 *  0x10-app-security-risks.md _(haanguloo)_ **Verificar que es MUY similar a la del 2013**
 *  0x11-t10.md **(completed)** **Verificar que es MUY similar a la del 2013 (los puntos que repiten)**
