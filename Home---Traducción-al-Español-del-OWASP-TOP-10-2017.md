@@ -10,7 +10,7 @@ Welcome to the Top10 wiki!
 *  0x05-introduction.md _(kensetsu)_
 *  0x06-release-notes.md _(gtalentolane)_
 *  0x10-app-security-risks.md _(haanguloo)_
-*  0x11-t10.md _(cphoton)_
+*  0x11-t10.md **(completed)**
 *  0xa1-injection.md _(joaquinperez-b)_
 *  0xa2-broken-authentication.md **(TO DO)**
 *  0xa3-sensitive-data-disclosure.md **(TO DO)**
