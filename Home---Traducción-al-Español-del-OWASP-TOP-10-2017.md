@@ -13,8 +13,8 @@ Welcome to the Top10 wiki!
 *  0x11-t10.md **(completed)** **Verificar que es MUY similar a la del 2013 (los puntos que repiten)**
 *  0xa1-injection.md _(joaquinperez-b)_ **Hay puntos que estan copiados del 2013, copiar su traducción**
 *  0xa2-broken-authentication.md _(Jebusito)_ **Hay puntos que estan copiados del 2013, copiar su traducción**
-*  0xa3-sensitive-data-disclosure.md _(Laura Perez)_**(TO DO)**
-*  0xa4-xxe.md **(TO DO)**
+*  0xa3-sensitive-data-disclosure.md _(Laura Perez)_
+*  0xa4-xxe.md _(Enrique Rossel)_
 *  0xa5-broken-access-control.md **(TO DO)**
 *  0xa6-security-misconfiguration.md **(TO DO)**
 *  0xa7-xss.md **(TO DO)** **Hay puntos que estan copiados del 2013, copiar su traducción (Era A3 antes)**
