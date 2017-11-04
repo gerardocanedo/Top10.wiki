@@ -20,7 +20,7 @@ Welcome to the Top10 wiki!
 *  0xa7-xss.md **(completed)**
 *  0xa8-insecure-deserialization.md _(erosseleth)_
 *  0xa9-known-vulns.md **(gerardocanedo)** **Hay puntos que estan copiados del 2013, copiar su traducción**
-*  0xaa-logging-detection-response.md **(TO DO)**
+*  0xaa-logging-detection-response.md _(haanguloo)_
 *  0xb0-next-devs.md **(TO DO)** **Verificar que es MUY similar a la del 2013**
 *  0xb1-next-testing.md **(TO DO)**
 *  0xb2-next-org.md **(TO DO)** **Verificar que es MUY similar a la del 2013**
