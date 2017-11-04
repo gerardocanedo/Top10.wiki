@@ -16,7 +16,7 @@ Welcome to the Top10 wiki!
 *  0xa3-sensitive-data-disclosure.md _(Laura Perez)_
 *  0xa4-xxe.md **(completed)**
 *  0xa5-broken-access-control.md **(completed)**
-*  0xa6-security-misconfiguration.md _(haanguloo)_
+*  0xa6-security-misconfiguration.md **(completed)**
 *  0xa7-xss.md _(gtalentolane)_ **Hay puntos que estan copiados del 2013, copiar su traducción (Era A3 antes)**
 *  0xa8-insecure-deserialization.md _(erosseleth)_
 *  0xa9-known-vulns.md **(gerardocanedo)** **Hay puntos que estan copiados del 2013, copiar su traducción**
