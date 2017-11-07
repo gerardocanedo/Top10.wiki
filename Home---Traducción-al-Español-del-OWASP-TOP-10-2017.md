@@ -22,9 +22,9 @@ Welcome to the Top10 wiki!
 *  0xa9-known-vulns.md **(completed)**
 *  0xaa-logging-detection-response.md _(haanguloo)_
 *  0xb0-next-devs.md **(completed)**
-*  0xb1-next-testing.md _(erosseleth)_
-*  0xb2-next-org.md **(TO DO)** **Verificar que es MUY similar a la del 2013**
-*  0xb3-next-app-mgrs.md **(TO DO)**
+*  0xb1-next-testing.md **(completed)**
+*  0xb2-next-org.md _(gerardocanedo)_
+*  0xb3-next-app-mgrs.md _(erosseleth)_
 *  0xc0-note-about-risks.md **(TO DO)** **Verificar que es MUY similar a la del 2013, salvo el ejemplo**
 *  0xc1-risk-factors.md **(TO DO)**
 *  0xd0-about-data.md **(TO DO)**
