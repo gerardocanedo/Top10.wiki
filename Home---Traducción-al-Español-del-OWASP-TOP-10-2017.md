@@ -12,7 +12,7 @@ Welcome to the Top10 wiki!
 *  0x10-app-security-risks.md **(completed)**
 *  0x11-t10.md **(completed)**
 *  0xa1-injection.md _(joaquinperez-b)_ **Hay puntos que estan copiados del 2013, copiar su traducción**
-*  0xa2-broken-authentication.md **(TO DO)** **Hay puntos que estan copiados del 2013, copiar su traducción**
+*  0xa2-broken-authentication.md _(martinmarsicano)_ **Hay puntos que estan copiados del 2013, copiar su traducción**
 *  0xa3-sensitive-data-disclosure.md _(Laura Perez)_
 *  0xa4-xxe.md **(completed)**
 *  0xa5-broken-access-control.md **(completed)**
