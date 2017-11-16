@@ -23,7 +23,7 @@ Welcome to the Top10 wiki!
 *  0xaa-logging-detection-response.md **(completed)**
 *  0xb0-next-devs.md **(completed)**
 *  0xb1-next-testing.md **(completed)**
-*  0xb2-next-org.md _(gerardocanedo)_
+*  0xb2-next-org.md **(completed)**
 *  0xb3-next-app-mgrs.md _(erosseleth)_
 *  0xc0-note-about-risks.md  _(haanguloo)_ **(TO DO)** **Verificar que es MUY similar a la del 2013, salvo el ejemplo**
 *  0xc1-risk-factors.md **(TO DO)**
