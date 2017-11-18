@@ -1,4 +1,7 @@
 # Glosario 
+
+Estos son los términos unificados para utilizar en la uniformización de la traducción
+
 ***
 
 A1:2017 Injection               --> Inyección
