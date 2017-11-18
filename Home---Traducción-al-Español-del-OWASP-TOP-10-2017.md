@@ -25,8 +25,8 @@ Welcome to the Top10 wiki!
 *  0xb1-next-testing.md **(completed)**
 *  0xb2-next-org.md **(completed)**
 *  0xb3-next-app-mgrs.md **(completed)**
-*  0xc0-note-about-risks.md  _(haanguloo)_ **Verificar que es MUY similar a la del 2013, salvo el ejemplo**
-*  0xc1-risk-factors.md **(TO DO)**
-*  0xd0-about-data.md **(TO DO)**
+*  0xc0-note-about-risks.md  **(completed)**
+*  0xc1-risk-factors.md _(haanguloo)_
+*  0xd0-about-data.md _(gerardocanedo)_
 *  0xd1-data-contributors.md **(TO DO)**
 *  0xf1-appendix-references.md **(TO DO)**
