@@ -29,4 +29,4 @@ Welcome to the Top10 wiki!
 *  0xc1-risk-factors.md _(haanguloo)_
 *  0xd0-about-data.md **(completed)**
 *  0xd1-data-contributors.md **(TO DO)**
-*  0xf1-appendix-references.md **(TO DO)**
+*  0xf1-appendix-references.md _(gerardocanedo)_
