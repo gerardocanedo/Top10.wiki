@@ -28,5 +28,5 @@ Welcome to the Top10 wiki!
 *  0xc0-note-about-risks.md  **(completed)**
 *  0xc1-risk-factors.md **(completed)**
 *  0xd0-about-data.md **(completed)**
-*  0xd1-data-contributors.md **(TO DO)**
+*  0xd1-data-contributors.md _(gobispo)_
 *  0xf1-appendix-references.md _(gerardocanedo)_
