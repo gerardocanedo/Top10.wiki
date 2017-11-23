@@ -13,3 +13,9 @@ A3:2017 Sensitive Data Exposure --> Exposición de Datos Sensibles
 Broken Access Control           --> Pérdida de Control de Acceso
 
 A10:2017 Insufficient Logging, Detection and Active Response --> Registro, Detección y Respuestas Activas Insuficientes
+
+
+Cheat Sheets --> Hojas de ayuda
+Proactive Controls --> Controles Proactivos
+Application Security Verification Standard --> Estándar de Verificación de Seguridad en Aplicaciones
+Testing Guide --> Guía de Pruebas
