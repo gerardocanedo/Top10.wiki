@@ -7,7 +7,7 @@ Welcome to the Top10 wiki!
 *  0x00-toc.md **(completed)**
 *  0x01-about-owasp.md **(completed)**
 *  0x02-foreword.md **(completed)**
-*  0x05-introduction.md _(kensetsu)_
+*  0x05-introduction.md **(completed)**
 *  0x06-release-notes.md **(completed)**
 *  0x10-app-security-risks.md **(completed)**
 *  0x11-t10.md **(completed)**
