@@ -14,6 +14,7 @@ Broken Access Control           --> Pérdida de Control de Acceso
 
 A10:2017 Insufficient Logging, Detection and Active Response --> Registro, Detección y Respuestas Activas Insuficientes
 
+OWASP Top 10 --> OWASP Top 10 y *(NO)* Top 10 de OWASP
 
 Cheat Sheets --> Hojas de ayuda
 Proactive Controls --> Controles Proactivos
