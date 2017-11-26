@@ -21,8 +21,11 @@ A10:2017 Insufficient Logging, Detection and Active Response --> Registro, Detec
 Secciones del OWASP Top 10
 
 What's Next For Developers --> Siguientes pasos para Desarrolladores
+
 What's Next For Testers --> Siguientes pasos para Verificadores
+
 What's Next For Organizations --> Siguientes pasos para Organizaciones
+
 What's Next For Application Managers --> Siguientes pasos para Gerentes de Aplicaciones
 
 ***
