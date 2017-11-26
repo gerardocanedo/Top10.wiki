@@ -41,3 +41,5 @@ Application Security Verification Standard --> Estándar de Verificación de S
 Testing Guide --> Guía de Pruebas
 
 OWASP Developer's Guide --> Guía de desarrollado de OWASP
+
+Software Assurance Maturity Model  --> Modelo de Madurez de Aseguramiento del Software
