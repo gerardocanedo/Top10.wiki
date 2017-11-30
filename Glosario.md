@@ -4,13 +4,13 @@ Estos son los términos unificados para utilizar en la uniformización de la tra
 
 ***
 
-A1:2017 Injection               --> Inyección
+A1:2017 Injection                --> Inyección
 
-A2:2017 Broken Authentication   --> Pérdida de Autenticación
+A2:2017 Broken Authentication    --> Pérdida de Autenticación
 
-A3:2017 Sensitive Data Exposure --> Exposición de Datos Sensibles
+A3:2017 Sensitive Data Exposure  --> Exposición de Datos Sensibles
 
-Broken Access Control           --> Pérdida de Control de Acceso
+A5:2017-Broken Access Control    --> A5:2017 Pérdida de Control de Acceso
 
 A8:2017 Insecure Deserialization --> Deserialización insegura
 
