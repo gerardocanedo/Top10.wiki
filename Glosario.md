@@ -14,7 +14,7 @@ Broken Access Control           --> Pérdida de Control de Acceso
 
 A8:2017 Insecure Deserialization --> Deserialización insegura
 
-A10:2017 Insufficient Logging, Detection and Active Response --> Registro, Detección y Respuestas Activas Insuficientes
+A10:2017 Insufficient Logging and Monitoring --> Registro y Monitoreo Insuficientes
 
 XML External Entity              --> Entidad Externa XML
 ***
