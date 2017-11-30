@@ -16,6 +16,7 @@ A8:2017 Insecure Deserialization --> Deserialización insegura
 
 A10:2017 Insufficient Logging, Detection and Active Response --> Registro, Detección y Respuestas Activas Insuficientes
 
+XML External Entity              --> Entidad Externa XML
 ***
 
 Secciones del OWASP Top 10
