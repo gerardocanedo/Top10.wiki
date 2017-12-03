@@ -12,16 +12,18 @@ A3:2017 Sensitive Data Exposure  --> Exposición de Datos Sensibles
 
 A4:2017 XML External Entity (XXE) --> Entidad Externa de XML
 
-A6:2017 Security Misconfiguration --> A6:2017 Configuración de Seguridad Incorrecta
+A5:2017-Broken Access Control    --> Pérdida de Control de Acceso
 
+A6:2017 Security Misconfiguration --> Configuración de Seguridad Incorrecta
 
-A5:2017-Broken Access Control    --> A5:2017 Pérdida de Control de Acceso
+A7:2017 Cross-Site Scripting (XSS) --> Secuencia de Comandos en Sitios Cruzados (XSS)
 
 A8:2017 Insecure Deserialization --> Deserialización insegura
 
+A9:2017 Using Components with Known Vulnerabilities --> Utilización de componentes con vulnerabilidades conocidas
+
 A10:2017 Insufficient Logging and Monitoring --> Registro y Monitoreo Insuficientes
 
-XML External Entity              --> Entidad Externa XML
 ***
 
 Secciones del OWASP Top 10
