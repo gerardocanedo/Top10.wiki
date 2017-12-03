@@ -49,7 +49,10 @@ Testing Guide --> Guía de Pruebas
 ***
 
 flaws     --> defectos
+
 framework --> framework
+
+***
 
 OWASP Developer's Guide --> Guía de desarrollado de OWASP
 
