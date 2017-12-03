@@ -12,6 +12,9 @@ A3:2017 Sensitive Data Exposure  --> Exposición de Datos Sensibles
 
 A4:2017 XML External Entity (XXE) --> Entidad Externa de XML
 
+A6:2017 Security Misconfiguration --> A6:2017 Configuración de Seguridad Incorrecta
+
+
 A5:2017-Broken Access Control    --> A5:2017 Pérdida de Control de Acceso
 
 A8:2017 Insecure Deserialization --> Deserialización insegura
