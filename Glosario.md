@@ -10,7 +10,7 @@ A2:2017 Broken Authentication    --> Pérdida de Autenticación
 
 A3:2017 Sensitive Data Exposure  --> Exposición de Datos Sensibles
 
-A4:2017 XML External Entity (XXE) --> Entidad Externa XML
+A4:2017 XML External Entity (XXE) --> Entidad Externa de XML
 
 A5:2017-Broken Access Control    --> A5:2017 Pérdida de Control de Acceso
 
