@@ -50,7 +50,7 @@ Testing Guide --> Guía de Pruebas
 
 ***
 
-flaws     --> defecto SALVO cuando se habla en los escenarios. En ese caso, al hablarse en ejecución, ya pasa a ser un defecto
+flaws     --> defecto SALVO cuando se habla en los escenarios. En ese caso, al hablarse en ejecución, ya pasa a ser una falla
 
 framework --> framework
 
